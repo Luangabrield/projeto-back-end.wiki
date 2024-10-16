@@ -1,1 +1,1 @@
-# Clique para ver a explicação do projeto
+# Clique aqui para ver a explicação do projeto
